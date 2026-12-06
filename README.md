@@ -14,14 +14,14 @@
 11. Quantity: The number of items purchased. 
 12. Discount: The discount applied to the product. 
 13. Profit: The profit (or loss) generated from the sale. 
-# First: We need to Make Report by using Pivot Table to answer these questions, You have Report Sheet to answer these questions: 
+# First: Make Report by using Pivot Table to answer these questions, You have Report Sheet to answer these questions: 
 1. Which region generated the highest total sales, and which region was the least profitable? 
 2. Identify which specific sub-category is losing the most money (the lowest negative profit) 
 3. Which segment-region combination yields the lowest total sales? 
 4. find the top 5 cities by total Sales. 
 5. What percentage of total sales does the state of California account for? (Sort Them from Descending Order)
 # Note: You will find the place for answering thesequestions using Pivot Table in the Report Sheets 
-# Now: You Need to Make Dashboard 
+# Now: Make Dashboard 
 1. Make Suitable Chart for the First question , Second question and Third question 
 2. Make Slicer for State and Ship Mode 
 3. Connect The Both Slicer to all Three Charts that you made using Report Connection 
