@@ -22,6 +22,6 @@
 5. What percentage of total sales does the state of California account for? (Sort Them from Descending Order)
 # Note: You will find the place for answering thesequestions using Pivot Table in the Report Sheets 
 # Now: Make Dashboard 
-1. Make Suitable Chart for the First question , Second question and Third question 
-2. Make Slicer for State and Ship Mode 
-3. Connect The Both Slicer to all Three Charts that you made using Report Connection 
+1. Make Suitable Chart for the First question , Second question and Third question. 
+2. Make Slicer for State and Ship Mode. 
+3. Connect The Both Slicer to all Three Charts that you made using Report Connection. 
