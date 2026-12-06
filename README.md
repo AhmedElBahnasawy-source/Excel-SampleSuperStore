@@ -1,1 +1,1 @@
-# Excel---Sample-Super-Store
+# Excel SampleSuperStore
